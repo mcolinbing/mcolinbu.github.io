@@ -1,0 +1,88 @@
+body {
+    background: #f8d6e2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #9a5973
+    text-align: center;
+
+}
+
+.container {
+    background-color: #fff5f9;
+    border: 2px solid #eca9c6;
+    padding: 40px;
+    border-radius: 25px;
+    margin: 50px auto;
+    width: 70%;
+    max-width: 600px;
+}
+.word {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    margin: 20px;
+}
+.letter {
+    font-size: 60px;
+    font-weight: bold;
+    position: relative;
+    animation: floating 2s ease-in-out infinite;
+}
+.pink {
+    color: #d973a3;
+}
+.purple {
+    color: #ae86cc;
+    animation-delay: 0.4s;
+}
+
+.letter:hover {
+    color: #f1c57f;
+}
+
+@keyframes floating {
+    0% {
+        top: 0px;
+    }
+    50% {
+        top: -20px;
+    }
+    100% {
+        top: 0px;
+    }
+}
+
+.japanese {
+    font-size: 25px;
+    color: #9a5671;
+}
+#cat {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+#cat:hover {
+    transform: scale(1.1);
+}
+
+/* cat message*/
+#message {
+    font-size: 20px;
+}
+
+#hearts {
+    font-size: 35px;
+    color: #dc75a5;
+}
+/*styling the pet button*/
+
+button { 
+    background-color: #eeaeca;
+    color: #743f59;
+    border: 2px solid #d186a7;
+    border-radius: 20px;
+    padding: 10 px 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #dcc6f2;
+}
